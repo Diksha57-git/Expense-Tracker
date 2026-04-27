@@ -1,0 +1,5 @@
+Date,Type,Description,Amount,Category,From,To
+2026-04-25,Expense,bus fare,50.0,Transport,,
+2026-04-16,Expense,book,500.0,Other,,
+2026-04-24,Savings,Bonus,5000.0,Savings,,
+2026-04-25,Savings,Bonus ,10000.0,Savings,,
